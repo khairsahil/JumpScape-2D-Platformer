@@ -33,8 +33,8 @@ JumpScape-2D-Platformer
 
 ## Screenshots
 
-![Gameplay](docs/gameplay.png)
-![Level](docs/level1.png)
+![Gameplay](docs/gameplay.PNG)
+![Level](docs/Level1.PNG)
 
 ---
 
