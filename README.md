@@ -18,7 +18,7 @@ Developed as a **Bachelor of Science in Information Technology final year projec
 ---
 
 ## Repository Structure
-'''
+```
 JumpScape-2D-Platformer
  ├── Assets
  ├── Packages
@@ -28,7 +28,7 @@ JumpScape-2D-Platformer
  ├── README.md
  ├── LICENSE
  └── .gitignore
-'''
+```
 ---
 
 ## Screenshots
