@@ -1,26 +1,49 @@
-#JumpScape-2D-Platformer
+# JumpScape – 2D Platformer
+
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-# 2D-platformer-game
-An immersive 2D side-scrolling platformer where players navigate a locked dungeon filled with monsters and traps. Developed as a Bachelor of Science in Information Technology project.
+JumpScape is a 2D side-scrolling platformer where players explore a locked dungeon filled with monsters, traps, and collectibles.
+
+Developed as a **Bachelor of Science in Information Technology final year project**.
 
 ---
 
 ## Features
-**Dynamic Movement:** Supports running, jumping, double jumping, and attacking.
-**Challenging Environment:** Features both grounded and air-suspended platforms with increasing difficulty levels.
-**Interactive Elements:** Collect items like cherries and use various potions to modify character behavior.
-**Enemies & Traps:** Encounter patrolled, stationed, and targeting enemies alongside a variety of traps.
-**Game Management:** Includes a full UI with a Start Menu, Pause Menu (Resume/Restart/Quit), and an End Screen.
+- **Dynamic Movement:** Supports running, jumping, double jumping, and attacking.
+- **Challenging Environment:** Features both grounded and air-suspended platforms with increasing difficulty levels.
+- **Interactive Elements:** Collect items like cherries and use various potions to modify character behavior.
+- **Enemies & Traps:** Encounter patrolled, stationed, and targeting enemies alongside a variety of traps.
+- **Game Management:** Includes a full UI with a Start Menu, Pause Menu (Resume/Restart/Quit), and an End Screen.
+
+---
+
+## Repository Structure
+
+JumpScape-2D-Platformer
+ ├── Assets
+ ├── Packages
+ ├── ProjectSettings
+ ├── docs
+ │   └── JumpScape_Blackbook.pdf
+ ├── README.md
+ ├── LICENSE
+ └── .gitignore
+
+---
+
+## Screenshots
+
+![Gameplay](docs/gameplay.png)
+![Level](docs/level1.png)
 
 ---
 
 ## Technical Specifications
-**Game Engine:** Unity3D 
-**Programming Language:** C# 
-**IDE:** Microsoft Visual Studio 
-**Art/Graphics:** Created using Gimp 
-**Platform:** Windows (64-bit) 
+- **Game Engine:** Unity3D 
+- **Programming Language:** C# 
+- **IDE:** Microsoft Visual Studio 
+- **Art/Graphics:** Created using Gimp 
+- **Platform:** Windows (64-bit) 
 
 ---
 
@@ -41,16 +64,16 @@ Unity Engine (compatible with version used during development)
 ---
 
 ### Installation
-1. Clone the repository: `git clone https://github.com/khairsahil/2D-platformer-game.git`
+1. Clone the repository: `git clone https://github.com/khairsahil/JumpScape-2D-Platformer.git`
 2. Open the project folder in **Unity Hub**.
-3. [cite_start]Load the `StartMenu` scene from the `Scenes` folder[cite: 130].
+3. Load the `StartMenu` scene from the `Scenes` folder.
 
 ---
 
 ## Future Enhancements
-Porting the game to the **Android** platform.
-Adding more complex enemy AI and additional NPC types.
-Implementing more diverse levels and new particle system animations.
+- Porting the game to the **Android** platform.
+- Adding more complex enemy AI and additional NPC types.
+- Implementing more diverse levels and new particle system animations.
 
 ---
 
