@@ -49,10 +49,10 @@ JumpScape-2D-Platformer
 
 ## Project Structure
 The game logic is divided into modular C# scripts for better maintainability:
-**PlayerMovement.cs:** Handles physics-based movement and animation states.
-**PlayerLife.cs:** Manages collision detection with traps and respawn logic.
-**ItemCollector.cs**: Manages the collection of in-game items.
-**CameraController.cs:** Implements a smooth camera follow system.
+- **PlayerMovement.cs:** Handles physics-based movement and animation states.
+- **PlayerLife.cs:** Manages collision detection with traps and respawn logic.
+- **ItemCollector.cs**: Manages the collection of in-game items.
+- **CameraController.cs:** Implements a smooth camera follow system.
 
 ---
 
